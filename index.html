@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madeleine Gallop · Open-source investigation &amp; geospatial analysis</title>
+  <meta name="description" content="Madeleine Gallop is an open-source investigator and geospatial analyst using OSINT, geolocation, remote sensing and interactive mapping to investigate how conflict, infrastructure and environmental change reshape landscapes.">
+  <meta property="og:title" content="Madeleine Gallop">
+  <meta property="og:description" content="Open-source investigation, geolocation, remote sensing and interactive mapping.">
+  <meta property="og:image" content="assets/great-meadow-poster.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="wordmark" href="#">Madeleine Gallop</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#writing">Writing</a>
+    <a href="#about">About</a>
+    <a href="assets/Resume_MG.pdf" target="_blank" rel="noopener">Résumé</a>
+    <a href="mailto:mig2135@columbia.edu">Email</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ INTRO ============ -->
+  <section class="intro">
+    <div class="intro-text">
+      <h1 class="visually-hidden">Madeleine Gallop</h1>
+      <p class="kicker mono"><mark>Open-source investigator · Geospatial analyst</mark></p>
+      <p class="bio">I’m an open-source investigator, geospatial analyst, and MS Urban Planning student at Columbia, with a background in Geography, Arabic, and Computer Science from Middlebury College. I use OSINT, geolocation, remote sensing, and interactive mapping to investigate how conflict, infrastructure, and environmental change reshape landscapes.</p>
+      <ul class="tags mono" aria-label="Skills">
+        <li>OSINT &amp; geolocation</li>
+        <li>Google Earth Engine</li>
+        <li>Python</li>
+        <li>JavaScript / D3</li>
+        <li>QGIS &amp; ArcGIS</li>
+        <li>Arabic, professional proficiency</li>
+      </ul>
+    </div>
+
+    <figure class="portrait">
+      <img src="assets/madeleine.jpg" alt="Madeleine Gallop smiling beside a yield sign in front of a yellow brick firehouse at golden hour, framed by a teal ribbon graphic" width="1000" height="1167">
+    </figure>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work" class="work">
+    <h2 class="section-head"><span class="mono">01</span> Selected work</h2>
+
+    <!-- Featured: Great Meadow -->
+    <article class="feature">
+      <div class="feature-media">
+        <video class="loop" src="assets/great-meadow-loop.mp4" poster="assets/great-meadow-poster.jpg" autoplay muted loop playsinline aria-label="Excerpt from the Great Meadow video: channels from a pre-dam map, overlaid in orange, line up with channels visible in the exposed riverbed"></video>
+      </div>
+      <div class="feature-body">
+        <p class="coords mono" data-coords="46.7775, 33.3706">46.7775° N, 33.3706° E <span>Kakhovka dam, Ukraine</span></p>
+        <h3>The Great Meadow: water across time</h3>
+        <p>After the Kakhovka dam was breached on 6 June 2023, the reservoir behind it drained and exposed a web of channels in the mud. Were they carved by the flood, or had the old river held its shape under seventy years of standing water?</p>
+        <p>I built a 3D map and video that follow the water through three eras: the pre-dam meadow, the reservoir, and the riverbed since the breach. Earth Engine water time series, a georeferenced map from c. 1775, a 1940s US Army survey and the class's 1,680 km canal network show which channels the reservoir preserved and which farmland lost its water.</p>
+        <p class="context">Made in <em>Soil Histories: The Great Meadow</em>, a Columbia GSAPP studio and seminar (Fall 2026) where the class is building a collective atlas of the Great Meadow. I was on the water team, which told the story of water over time.</p>
+        <p class="meta mono">Earth Engine · Python · GDAL · MapLibre 3D · bathymetry modelling</p>
+        <p class="links">
+          <button type="button" class="linkish" id="play-cut">▶ Watch a 3-minute excerpt</button>
+          <a href="https://github.com/madgallop/atlas-v2-madeleine" target="_blank" rel="noopener">Code ↗</a>
+        </p>
+        <p class="draft mono">Draft. The full video will be posted after the class's public review on December 15, 2026.</p>
+      </div>
+    </article>
+
+    <!-- Featured: Meknes -->
+    <article class="feature flip">
+      <div class="feature-media">
+        <img src="assets/meknes.jpg" alt="Side-by-side satellite images of Bougraa, Meknes: in 2004 a grid of empty plots beside the airfield; by 2026 the plots are a dense neighborhood and the area to the south is cleared ground" loading="lazy">
+      </div>
+      <div class="feature-body">
+        <p class="coords mono" data-coords="33.893, -5.547">33.893° N, 5.547° W <span>Meknes, Morocco</span></p>
+        <h3>Promised Slum-Free: Meknes and the Villes Sans Bidonvilles program</h3>
+        <p>In 2004, Meknes was promoted as Morocco's first city without bidonvilles. It still hasn't been declared slum-free. This spatial investigation asks where the bidonvilles went.</p>
+        <p>I georeferenced scanned planning maps, digitized every clearance and resettlement site, and paired Landsat, Sentinel-2 and Dynamic World time series with French and Arabic press archives. Every date and location is tagged with its source and a confidence level.</p>
+        <p class="meta mono">Archival georeferencing · Earth Engine · Arabic &amp; French sources · MapLibre</p>
+        <p class="links">
+          <a href="https://madgallop.github.io/meknes-vsb/?layout=split#1" target="_blank" rel="noopener">View the investigation ↗</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- Airwars -->
+    <div class="airwars">
+      <div class="airwars-intro">
+        <h3>Civilian-harm geolocation for Airwars</h3>
+        <p>As a volunteer geolocation analyst at <a href="https://airwars.org" target="_blank" rel="noopener">Airwars</a> (2025–26), I geolocated incidents of civilian harm in Syria and Gaza from social media footage and satellite imagery, working from Arabic-language sources for verification reports.</p>
+      </div>
+      <a class="incident" href="https://airwars.org/civilian-casualties/rs4940-december-1-2024/" target="_blank" rel="noopener">
+        <p class="coords mono">36.209788° N, 37.127043° E</p>
+        <p class="incident-id mono">RS4940 · 1 Dec 2024</p>
+        <h4>Strike near Aleppo University Hospital</h4>
+        <p>Up to 12 civilians reported killed. Geolocated from audio-visual material across 52 mostly Arabic-language sources.</p>
+        <span class="go mono">Read the assessment ↗</span>
+      </a>
+      <a class="incident" href="https://airwars.org/civilian-casualties/rs4945-december-1-2024/" target="_blank" rel="noopener">
+        <p class="coords mono">36.191870° N, 37.131851° E</p>
+        <p class="incident-id mono">RS4945 · 1 Dec 2024</p>
+        <h4>Strike in Al-Izaa, Aleppo</h4>
+        <p>Two civilians reported injured near the Iranian consulate. Geolocated to an exact point from 17 sources.</p>
+        <span class="go mono">Read the assessment ↗</span>
+      </a>
+    </div>
+
+    <!-- Grid of other projects -->
+    <div class="grid">
+      <article class="card">
+        <a href="https://madgallop.github.io/lebanon-protest-map/" target="_blank" rel="noopener" class="card-img"><img src="assets/lebanon.jpg" alt="Map of Lebanon with red cedar markers and a timeline of protest dates from 2010 to 2014" loading="lazy"></a>
+        <p class="coords mono">33.894° N, 35.502° E <span>Lebanon</span></p>
+        <h3><a href="https://madgallop.github.io/lebanon-protest-map/" target="_blank" rel="noopener">Bread, Pounds and Protest</a></h3>
+        <p>Senior thesis. I scraped Arabic- and English-language news archives in Python to map economic protests in Lebanon since 1987, told as a scrolling map with headlines from the record.</p>
+        <p class="meta mono">Python scraping · Arabic &amp; English archives · Mapbox scrollytelling</p>
+      </article>
+
+      <article class="card">
+        <a href="https://madgallop.github.io/jaffa-oranges/" target="_blank" rel="noopener" class="card-img"><img src="assets/jaffa.jpg" alt="Map of Jaffa with a circle of orange-blossom symbols beside citrus grove parcels filled with archival text" loading="lazy"></a>
+        <p class="coords mono">32.05° N, 34.75° E <span>Jaffa, Palestine</span></p>
+        <h3><a href="https://madgallop.github.io/jaffa-oranges/" target="_blank" rel="noopener">The Perfect Bite: Collaboration and Dispossession in Jaffa</a></h3>
+        <p>A cartographic history of the Jaffa orange groves, from the Palestinian citrus industry of the late 19th century through the Nakba and the groves' erasure under Israeli development.</p>
+        <p class="meta mono">Historical cartography · Mapbox storytelling</p>
+      </article>
+
+      <article class="card">
+        <a href="https://madgallop.github.io/purse-walk/" target="_blank" rel="noopener" class="card-img"><img src="assets/purse.jpg" alt="Purple PURSE website with a pixel-art handbag and butterflies, titled Personal stress maps of the city" loading="lazy"></a>
+        <p class="coords mono">40.808° N, 73.962° W <span>New York</span></p>
+        <h3><a href="https://madgallop.github.io/purse-walk/" target="_blank" rel="noopener">PURSE: personal stress maps of the city</a></h3>
+        <p>We designed and built a purse with a skin-conductance sensor and a pixel pet that panics when you do. We wore it on walks, logged the routes, and mapped where in the city our stress went up. Forthcoming in <em>Urban Magazine</em>.</p>
+        <p class="meta mono">Physical computing · Strava GPS · web mapping</p>
+      </article>
+
+      <article class="card">
+        <a href="https://sites.middlebury.edu/gallopremotesensing/" target="_blank" rel="noopener" class="card-img"><img src="assets/remote-sensing.jpg" alt="Land cover classification of Madagascar in orange, lilac and green" loading="lazy"></a>
+        <p class="coords mono">21.26° S, 47.42° E <span>Ranomafana, Madagascar</span></p>
+        <h3><a href="https://sites.middlebury.edu/gallopremotesensing/" target="_blank" rel="noopener">Protected areas and deforestation in Madagascar</a></h3>
+        <p>Custom land-cover classifications compared against global tree-cover products to test whether protected areas slow deforestation, with a temporal case study of Ranomafana National Park.</p>
+        <p class="meta mono">Supervised classification · change detection · Earth Engine</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ WRITING ============ -->
+  <section id="writing" class="writing">
+    <h2 class="section-head"><span class="mono">02</span> Writing &amp; publications</h2>
+    <ol class="pubs">
+      <li>
+        <span class="date mono">Forthcoming</span>
+        <span class="title">The Importance of Play and the Urban Sensing Purse</span>
+        <span class="venue">Urban Magazine</span>
+      </li>
+      <li>
+        <span class="date mono">Dec 2025</span>
+        <a class="title" href="https://www.researchgate.net/publication/398762757_Obvious_and_obscure_actors_are_planting_trees_in_rural_Africa" target="_blank" rel="noopener">Obvious and obscure actors are planting trees in rural Africa ↗</a>
+        <span class="venue">Environmental Research Letters</span>
+      </li>
+      <li>
+        <span class="date mono">Dec 2024</span>
+        <a class="title" href="https://sites.middlebury.edu/mappingglobalization/" target="_blank" rel="noopener">Middlebury Atlas of Globalization: A concise, visual guide to our globalized world ↗</a>
+        <span class="venue">Langenscheidt bei PONS</span>
+      </li>
+      <li>
+        <span class="date mono">Sep 2023</span>
+        <a class="title" href="https://justruralfutures.substack.com/p/from-mining-hub-to-affluent-playground" target="_blank" rel="noopener">From Mining Hub to Affluent Playground: Migration, Equity, and Housing Challenges in Crested Butte ↗</a>
+        <span class="venue">Just Rural Futures</span>
+      </li>
+      <li>
+        <span class="date mono">Mar 2023</span>
+        <a class="title" href="https://aag.secure-platform.com/aag2023/gallery/rounds/54/details/42879" target="_blank" rel="noopener">Local Worker Adaptation to Rural Gentrification in Crested Butte, CO ↗</a>
+        <span class="venue">American Association of Geographers, annual meeting</span>
+      </li>
+      <li>
+        <span class="date mono">Dec 2022</span>
+        <a class="title" href="https://issuu.com/middgeog/docs/fall_2022" target="_blank" rel="noopener">A Quieter Sense of Place ↗</a>
+        <span class="venue">Middlebury Geographic</span>
+      </li>
+      <li>
+        <span class="date mono">Mar 2022</span>
+        <a class="title" href="https://www.middleburycampus.com/article/2022/03/the-persistence-of-orientalism-in-middlebury-arabic-language-education" target="_blank" rel="noopener">The Persistence of Orientalism in Middlebury Arabic Language Education ↗</a>
+        <span class="venue">The Middlebury Campus (opinion)</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about">
+    <h2 class="section-head"><span class="mono">03</span> About</h2>
+    <div class="about-cols">
+      <div class="about-text">
+        <p>I work in Python, JavaScript, Google Earth Engine, and GIS, and I'm professionally proficient in Arabic, with advanced Moroccan Darija and Jordanian dialects from time in Meknes and Amman.</p>
+        <p>Outside of the geospatial world, I love to run, canoe, play cribbage, and take the train to the beach.</p>
+      </div>
+      <ul class="cv">
+        <li><span class="mono">2026–28</span> MS Urban Planning, Columbia GSAPP</li>
+        <li><span class="mono">2025–26</span> Volunteer Geolocation Analyst, Airwars</li>
+        <li><span class="mono">2020–26</span> Researcher &amp; data visualization, Rozalia Project</li>
+        <li><span class="mono">2024–25</span> CASA I Fellow, Arab American Language Institute, Meknes</li>
+        <li><span class="mono">2024</span> Marine Data Scientist, NOAA NCCOS</li>
+        <li><span class="mono">2024</span> BA Geography &amp; Arabic, CS minor, Middlebury College, summa cum laude</li>
+        <li class="cv-link"><a href="assets/Resume_MG.pdf" target="_blank" rel="noopener">Full résumé (PDF) ↗</a></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+  <p class="big"><a href="mailto:mig2135@columbia.edu">mig2135@columbia.edu</a></p>
+  <p class="mono small">
+    <a href="https://github.com/madgallop" target="_blank" rel="noopener">GitHub</a> ·
+    <a href="assets/Resume_MG.pdf" target="_blank" rel="noopener">Résumé</a> ·
+    New York, NY
+  </p>
+  </div>
+</footer>
+
+<div class="toast mono" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
