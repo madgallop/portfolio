@@ -17,7 +17,7 @@ python3 -m http.server 8000     # then open http://localhost:8000
 ```
 
 ## Great Meadow video
-`assets/great-meadow-cut.mp4` is a silent 3-minute excerpt (opening + the 1775-map answer). After the December 15, 2026 review, swap in the full video link and delete the "Draft" line in `index.html`.
+The full video is on Vimeo (video 1258660113). The "Watch the full video" button in `index.html` swaps the silent preview loop for the Vimeo player (see `script.js`). `assets/great-meadow-cut.mp4` is no longer used.
 
 ## Links still to fill in
 Search `data-todo` in `index.html`. Until a URL is added, those links can't be clicked, and the ones in link rows are hidden.

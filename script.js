@@ -26,27 +26,19 @@ if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.querySelectorAll('video[autoplay]').forEach((v) => { v.pause(); v.controls = true; });
 }
 
-// Great Meadow: swap the silent loop for the 3-minute excerpt (no audio track), with controls.
-const playCut = document.getElementById('play-cut');
-const loop = document.querySelector('video.loop');
-if (playCut && loop) {
-  playCut.addEventListener('click', () => {
-    if (loop.dataset.mode !== 'cut') {
-      loop.dataset.mode = 'cut';
-      loop.loop = false;
-      loop.muted = true;
-      loop.controls = true;
-      loop.src = 'assets/great-meadow-cut.mp4';
-      loop.setAttribute('aria-label', 'Three-minute excerpt from the Great Meadow video');
-      playCut.textContent = '↺ Back to the preview loop';
-      loop.play();
-      loop.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    } else {
-      loop.dataset.mode = 'loop';
-      loop.src = 'assets/great-meadow-loop.mp4';
-      loop.loop = true; loop.muted = true; loop.controls = false;
-      playCut.textContent = '▶ Watch a 3-minute excerpt';
-      loop.play();
-    }
+// Great Meadow: swap the silent preview loop for the full video on Vimeo.
+const playFull = document.getElementById('play-full');
+const loopVideo = document.querySelector('video.loop');
+if (playFull && loopVideo) {
+  playFull.addEventListener('click', () => {
+    const media = loopVideo.closest('.feature-media');
+    media.innerHTML = '<div style="padding:75% 0 0 0;position:relative;">' +
+      '<iframe src="https://player.vimeo.com/video/1258660113?autoplay=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479" ' +
+      'frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" ' +
+      'referrerpolicy="strict-origin-when-cross-origin" ' +
+      'style="position:absolute;top:0;left:0;width:100%;height:100%;" ' +
+      'title="The Great Meadow: water across time"></iframe></div>';
+    playFull.remove();
+    media.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 }
